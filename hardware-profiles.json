@@ -1,0 +1,17 @@
+[
+  {
+    "name": "generic-amd",
+    "notes": "Any laptop with an AMD processor that no model-specific profile names. A laptop that joins with a code lands here until somebody adds a profile for its model.",
+    "disko": "Sextant's default: GPT, 1 GB EFI partition, the rest one LUKS2 volume with an ext4 root, on the disk the installer picks"
+  },
+  {
+    "name": "generic-intel",
+    "notes": "Any laptop with an Intel processor that no model-specific profile names. A laptop that joins with a code lands here until somebody adds a profile for its model.",
+    "disko": "Sextant's default: GPT, 1 GB EFI partition, the rest one LUKS2 volume with an ext4 root, on the disk the installer picks"
+  },
+  {
+    "name": "vm",
+    "notes": "A virtual machine, for trying Sextant out.",
+    "disko": "Sextant's default: GPT, 1 GB EFI partition, the rest one LUKS2 volume with an ext4 root, on the disk the installer picks"
+  }
+]
